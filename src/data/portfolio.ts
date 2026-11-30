@@ -221,12 +221,11 @@ export const portfolioConfig = {
       id: "iit-ropar-ta",
       organization: "Indian Institute of Technology Ropar",
       role: "Teaching Assistant — Software Engineering (Course C305)",
-      dates: "2025 – Present (Editable)",
-      datesNote: "Editable date range in src/data/portfolio.ts",
+      dates: "January 2026 – May 2026",
       location: "Rupnagar, Punjab, India",
       logo: "/logos/iitropar.png",
       logoAlt: "IIT Ropar official emblem",
-      current: true,
+      current: false,
       summary:
         "Supporting course instruction, laboratory sessions, and student engineering projects in core software engineering principles and collaborative development.",
       contributions: [
@@ -304,7 +303,7 @@ export const portfolioConfig = {
       logoAlt: "Indian Institute of Technology Ropar logo",
       highlights: [
         "Coursework: Data Structures & Algorithms, Advanced Operating Systems, Computer Networks, Computer Systems, Introduction to Artificial Intelligence, Machine Learning, Deep Learning",
-        "Teaching Assistant for Software Engineering (Course C305)",
+        "Teaching Assistant for Software Engineering (Course C305) — January to May 2026",
       ],
     },
     {
@@ -708,7 +707,7 @@ export const portfolioConfig = {
     {
       id: "ta-iitrpr",
       title: "Teaching Assistant — Software Engineering (C305)",
-      detail: "Indian Institute of Technology Ropar · Academic mentoring and software engineering coursework support.",
+      detail: "Indian Institute of Technology Ropar · January – May 2026 · Academic mentoring and software engineering coursework support.",
     },
     {
       id: "flipkart-grid",
