@@ -298,7 +298,7 @@ export const portfolioConfig = {
       degree: "M.Tech in Artificial Intelligence",
       dates: "2025 – 2027",
       location: "Rupnagar, Punjab",
-      cgpa: "7.85",
+      cgpa: "8.48",
       logo: "/logos/iitropar.png",
       logoAlt: "Indian Institute of Technology Ropar logo",
       highlights: [
